@@ -1,0 +1,17 @@
+{
+  "name": "open-weather",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node-telegram-bot-api": "^0.64.12"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "appwrite": "^21.3.0",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
